@@ -118,4 +118,3 @@ async def kullanıcı(ctx, member: discord.Member = None):
     embed.set_thumbnail(url=member.avatar.url if member.avatar else None)
     await ctx.send(embed=embed)
 bot.run(TOKEN)
-bot.run(TOKEN)
